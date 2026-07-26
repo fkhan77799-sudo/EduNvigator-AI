@@ -1,0 +1,6 @@
+{
+  "name": "EduNavigator AI",
+  "description": "AI-powered academic & career planner for Pakistani students with scholarship guidance, study plans, skill roadmaps, resume analysis, and interview practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
